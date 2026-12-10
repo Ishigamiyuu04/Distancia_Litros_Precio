@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:Distancia_Litros_Precio.ViewModels"
+             x:Class="Distancia_Litros_Precio.Views.RendimientoPage"
+             x:DataType="vm:RendimientoViewModel"
+             Title="RendimientoPage">
+    <VerticalStackLayout>
+        <Entry Placeholder="Ingrese la distancia recorrida (km)"
+               Keyboard="Numeric"
+               Text="{Binding DistanciaRecorrida}"/>
+        
+        <Entry Placeholder="Ingrese los litros consumidos"
+               Keyboard="Numeric"
+               Text="{Binding LitrosConsumidos}"/>
+        
+        <Entry Placeholder="Ingrese el precio por litro"
+               Keyboard="Numeric"
+               Text="{Binding PrecioPorLitro}"/>
+        
+        <Button Text="Calcular"
+                Command="{Binding CalcularCommand}"/>
+        
+        <Label Text="{Binding Rendimiento}"
+                FontSize="22"/>
+        
+        <Label Text="{Binding Costo}"
+                FontSize="22"/>
+        
+        <Label Text="{Binding CategoriaRendimiento}"
+                FontSize="18"/>
+    </VerticalStackLayout>
+</ContentPage>
